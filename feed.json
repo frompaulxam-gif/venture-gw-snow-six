@@ -1,0 +1,135 @@
+{
+ "title": "Venture Archives",
+ "subtitle": "G-Wagon snow edits",
+ "ratio": "0.5625",
+ "groups": {
+  "GW01": "Blue Look",
+  "GW03": "Walk And Pose",
+  "GW02": "Second Look"
+ },
+ "order": [
+  "GW01",
+  "GW03",
+  "GW02"
+ ],
+ "items": [
+  {
+   "title": "Blue Look",
+   "tag": "C3 \u00b7 Chalet",
+   "tagAlt": false,
+   "short": "C3",
+   "id": "GW01_C3",
+   "group": "GW01",
+   "kind": "video",
+   "dur": 6.54,
+   "audio": false,
+   "shots": [
+    0.0,
+    1.625,
+    2.958,
+    4.375
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Blue Look",
+   "tag": "M2 \u00b7 Mountain",
+   "tagAlt": true,
+   "short": "M2",
+   "id": "GW01_M2",
+   "group": "GW01",
+   "kind": "video",
+   "dur": 6.54,
+   "audio": false,
+   "shots": [
+    0.0,
+    1.625,
+    2.958,
+    4.375
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Walk And Pose",
+   "tag": "C3 \u00b7 Chalet",
+   "tagAlt": false,
+   "short": "C3",
+   "id": "GW03_C3",
+   "group": "GW03",
+   "kind": "video",
+   "dur": 10.08,
+   "audio": false,
+   "shots": [
+    0.0,
+    2.0,
+    4.417,
+    6.417,
+    8.417
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Walk And Pose",
+   "tag": "M2 \u00b7 Mountain",
+   "tagAlt": true,
+   "short": "M2",
+   "id": "GW03_M2",
+   "group": "GW03",
+   "kind": "video",
+   "dur": 10.08,
+   "audio": false,
+   "shots": [
+    0.0,
+    2.042,
+    4.375,
+    6.458,
+    8.375
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Second Look",
+   "tag": "C3 \u00b7 Chalet",
+   "tagAlt": false,
+   "short": "C3",
+   "id": "GW02_C3",
+   "group": "GW02",
+   "kind": "video",
+   "dur": 10.21,
+   "audio": false,
+   "shots": [
+    0.0,
+    2.042,
+    4.042,
+    6.375,
+    8.25
+   ],
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Second Look",
+   "tag": "M2 \u00b7 Mountain",
+   "tagAlt": true,
+   "short": "M2",
+   "id": "GW02_M2",
+   "group": "GW02",
+   "kind": "video",
+   "dur": 10.21,
+   "audio": false,
+   "shots": [
+    0.0,
+    2.042,
+    4.042,
+    6.375,
+    8.292
+   ],
+   "w": 1080,
+   "h": 1920
+  }
+ ]
+}
